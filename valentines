@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kimzhien 💖</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ffdde1, #ee9ca7);
+            padding-top: 100px;
+            overflow: hidden;
+        }
+        h1 {
+            color: #d6336c;
+            font-size: 38px;
+        }
+        p {
+            font-size: 20px;
+            color: #444;
+        }
+        .buttons {
+            margin-top: 40px;
+        }
+        button {
+            font-size: 20px;
+            padding: 12px 25px;
+            margin: 10px;
+            border-radius: 12px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        #yesBtn {
+            background-color: #ff4d6d;
+            color: white;
+        }
+        #yesBtn:hover {
+            background-color: #ff1e4d;
+        }
+        #noBtn {
+            background-color: #6c757d;
+            color: white;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Kimzhien 💕</h1>
+    <h1>Will You Be My Valentine? 💖</h1>
+
+    <p>
+        Karl has a question for you… 👀<br><br>
+        Are you a magician? ✨<br>
+        Because whenever I look at you… everyone else disappears. 😌💕
+    </p>
+
+    <div class="buttons">
+        <button id="yesBtn" onclick="sayYes()">Yes 💘</button>
+        <button id="noBtn" onmouseover="moveButton()">No 😢</button>
+    </div>
+
+    <!-- Cute Background Music -->
+    <audio autoplay loop>
+        <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_115b9b9a4c.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function sayYes() {
+            document.body.innerHTML = `
+                <h1>YAYYYY!!! 💕🥰</h1>
+                <p>Best decision ever, Kimzhien 😌💖<br>
+                Karl is officially the happiest person alive 💘</p>
+            `;
+        }
+
+        function moveButton() {
+            var button = document.getElementById("noBtn");
+            button.style.top = Math.random() * window.innerHeight + "px";
+            button.style.left = Math.random() * window.innerWidth + "px";
+        }
+    </script>
+
+</body>
+</html>
